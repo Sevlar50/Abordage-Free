@@ -1,8 +1,12 @@
 # Абордажъ — Abordage Reader
 
-Бесплатная читалка для Android: локальная библиотека, EPUB, FB2, TXT и каталоги OPDS.
+Бесплатная читалка для Android 10 и новее: локальная библиотека, EPUB, FB2, TXT и каталоги OPDS.
 
 **Официальный сайт:** [getabordage.ru](https://getabordage.ru/)
+
+**Разработчик:** Abordage Reader · **Поддержка:** [hello@getabordage.ru](mailto:hello@getabordage.ru)
+
+[Политика конфиденциальности](PRIVACY.md) · [Лицензии, шрифты и сторонние компоненты](THIRD_PARTY_LICENSES.txt)
 
 ## Скачать
 
